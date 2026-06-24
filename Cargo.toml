@@ -1,7 +1,10 @@
 [package]
-name = "comm"
+name = "p2cm"
 version = "0.1.0"
 edition = "2024"
+repository = "https://github.com/tascord/p2cm"
+description = "p2p p2cm lib for rust"
+license = "MIT"
 
 [dependencies]
 libp2p = { version = "0.54", features = ["mdns", "noise", "quic", "tcp", "yamux", "tokio", "identify", "ping", "serde"] }

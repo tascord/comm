@@ -61,7 +61,7 @@ impl Comms {
         let behaviour = CommsBehaviour {
             ping: ping::Behaviour::new(Default::default()),
             identify: identify::Behaviour::new(
-                identify::Config::new("comm/1.0".to_string(), keypair.public())
+                identify::Config::new("p2cm/1.0".to_string(), keypair.public())
                     .with_interval(Duration::from_secs(10)),
             ),
             mdns: mdns::tokio::Behaviour::new(
